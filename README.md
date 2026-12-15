@@ -65,8 +65,8 @@ El perfil `preview` de `eas.json` genera un `.apk` con `"distribution": "interna
 
 ## Descarga del APK
 
-- **Build en EAS:** PEGAR_ENLACE_DEL_BUILD_DE_EXPO_DEV
-- **GitHub Releases:** PEGAR_ENLACE_DEL_RELEASE
+- **Build en EAS:** https://expo.dev/accounts/chrisapon/projects/ecotrack-mobile/builds/9ed808aa-6200-421c-afb0-d0eda7df0682
+- **GitHub Releases:** https://github.com/Ney20JR/ecotrack-mobile/releases/tag/v1.0.0
 
 ![Código QR de descarga](screenshots/qr-apk.png)
 
